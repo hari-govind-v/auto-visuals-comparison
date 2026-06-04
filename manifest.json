@@ -1,0 +1,202 @@
+{
+  "run": "run_20260604_152151",
+  "photo_count": 28,
+  "photos": [
+    {
+      "id": "photo_00",
+      "label": "Photo 0",
+      "input": "images/photo_00/input.jpg",
+      "autovisuals": "images/photo_00/output.jpg",
+      "carbg": "images/photo_00/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_01",
+      "label": "Photo 1",
+      "input": "images/photo_01/input.jpg",
+      "autovisuals": "images/photo_01/output.jpg",
+      "carbg": "images/photo_01/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_02",
+      "label": "Photo 2",
+      "input": "images/photo_02/input.jpg",
+      "autovisuals": "images/photo_02/output.jpg",
+      "carbg": "images/photo_02/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_03",
+      "label": "Photo 3",
+      "input": "images/photo_03/input.jpg",
+      "autovisuals": "images/photo_03/output.jpg",
+      "carbg": "images/photo_03/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_04",
+      "label": "Photo 4",
+      "input": "images/photo_04/input.jpg",
+      "autovisuals": "images/photo_04/output.jpg",
+      "carbg": "images/photo_04/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_05",
+      "label": "Photo 5",
+      "input": "images/photo_05/input.jpg",
+      "autovisuals": "images/photo_05/output.jpg",
+      "carbg": "images/photo_05/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_06",
+      "label": "Photo 6",
+      "input": "images/photo_06/input.jpg",
+      "autovisuals": "images/photo_06/output.jpg",
+      "carbg": "images/photo_06/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_07",
+      "label": "Photo 7",
+      "input": "images/photo_07/input.jpg",
+      "autovisuals": "images/photo_07/output.jpg",
+      "carbg": "images/photo_07/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_08",
+      "label": "Photo 8",
+      "input": "images/photo_08/input.jpg",
+      "autovisuals": "images/photo_08/output.jpg",
+      "carbg": "images/photo_08/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_09",
+      "label": "Photo 9",
+      "input": "images/photo_09/input.jpg",
+      "autovisuals": "images/photo_09/output.jpg",
+      "carbg": "images/photo_09/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_10",
+      "label": "Photo 10",
+      "input": "images/photo_10/input.jpg",
+      "autovisuals": "images/photo_10/output.jpg",
+      "carbg": "images/photo_10/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_11",
+      "label": "Photo 11",
+      "input": "images/photo_11/input.jpg",
+      "autovisuals": "images/photo_11/output.jpg",
+      "carbg": "images/photo_11/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_12",
+      "label": "Photo 12",
+      "input": "images/photo_12/input.jpg",
+      "autovisuals": "images/photo_12/output.jpg",
+      "carbg": "images/photo_12/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_13",
+      "label": "Photo 13",
+      "input": "images/photo_13/input.jpg",
+      "autovisuals": "images/photo_13/output.jpg",
+      "carbg": "images/photo_13/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_14",
+      "label": "Photo 14",
+      "input": "images/photo_14/input.jpg",
+      "autovisuals": "images/photo_14/output.jpg",
+      "carbg": "images/photo_14/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_15",
+      "label": "Photo 15",
+      "input": "images/photo_15/input.jpg",
+      "autovisuals": "images/photo_15/output.jpg",
+      "carbg": "images/photo_15/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_16",
+      "label": "Photo 16",
+      "input": "images/photo_16/input.jpg",
+      "autovisuals": "images/photo_16/output.jpg",
+      "carbg": "images/photo_16/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_17",
+      "label": "Photo 17",
+      "input": "images/photo_17/input.jpg",
+      "autovisuals": "images/photo_17/output.jpg",
+      "carbg": "images/photo_17/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_18",
+      "label": "Photo 18",
+      "input": "images/photo_18/input.jpg",
+      "autovisuals": "images/photo_18/output.jpg",
+      "carbg": "images/photo_18/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_19",
+      "label": "Photo 19",
+      "input": "images/photo_19/input.jpg",
+      "autovisuals": "images/photo_19/output.jpg",
+      "carbg": "images/photo_19/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_20",
+      "label": "Photo 20",
+      "input": "images/photo_20/input.jpg",
+      "autovisuals": "images/photo_20/output.jpg",
+      "carbg": "images/photo_20/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_21",
+      "label": "Photo 21",
+      "input": "images/photo_21/input.jpg",
+      "autovisuals": "images/photo_21/output.jpg",
+      "carbg": "images/photo_21/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_22",
+      "label": "Photo 22",
+      "input": "images/photo_22/input.jpg",
+      "autovisuals": "images/photo_22/output.jpg",
+      "carbg": "images/photo_22/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_23",
+      "label": "Photo 23",
+      "input": "images/photo_23/input.jpg",
+      "autovisuals": "images/photo_23/output.jpg",
+      "carbg": "images/photo_23/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_24",
+      "label": "Photo 24",
+      "input": "images/photo_24/input.jpg",
+      "autovisuals": "images/photo_24/output.jpg",
+      "carbg": "images/photo_24/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_25",
+      "label": "Photo 25",
+      "input": "images/photo_25/input.jpg",
+      "autovisuals": "images/photo_25/output.jpg",
+      "carbg": "images/photo_25/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_26",
+      "label": "Photo 26",
+      "input": "images/photo_26/input.jpg",
+      "autovisuals": "images/photo_26/output.jpg",
+      "carbg": "images/photo_26/carbg_transformed.jpg"
+    },
+    {
+      "id": "photo_27",
+      "label": "Photo 27",
+      "input": "images/photo_27/input.jpg",
+      "autovisuals": "images/photo_27/output.jpg",
+      "carbg": "images/photo_27/carbg_transformed.jpg"
+    }
+  ]
+}
